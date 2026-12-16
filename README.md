@@ -12,4 +12,4 @@ Pagi hari saat saya ingin berangkat kerja, saya diberi sebuah video dari akun sp
   <img width="461" height="1024" alt="image" src="https://github.com/user-attachments/assets/e8019cc1-4dfe-4301-9662-17a35c66fec8" />
 <p>
 
-Saya coba iseng jalankan ini di WSL dan hasilnya bikin geleng-geleng kepala di awal, tetapi tidak ditemukan sebuah kebocoran. Jadi, saya suruh Saseko untuk meneliti apa saja yang ada didalam dan bisa dilihat di REPORT.md
+Saya coba iseng jalankan ini di WSL dan hasilnya bikin geleng-geleng kepala di awal, tetapi tidak ditemukan sebuah kebocoran. Jadi, saya suruh Saseko untuk meneliti apa saja yang ada didalam dan bisa dilihat di [REPORT.md](REPORT.md)
